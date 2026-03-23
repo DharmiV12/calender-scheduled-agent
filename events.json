@@ -1,0 +1,24 @@
+{
+    "events": [
+        {
+            "title": "call with client",
+            "time": "2026-03-23T20:00",
+            "duration minutes": 60
+        },
+        {
+            "title": "Meeting with employees",
+            "time": "2026-03-25T10:00",
+            "duration minutes": 60
+        },
+        {
+            "title": "go to hospital",
+            "time": "2026-03-24T20:00",
+            "duration minutes": 120
+        },
+        {
+            "title": "go to mall",
+            "time": "2026-03-25T10:30",
+            "duration minutes": 60
+        }
+    ]
+}
