@@ -3,14 +3,7 @@ from langchain.agents import create_agent
 from tools import tools
 from dotenv import load_dotenv
 from fastapi import HTTPException
-import logging
-
-logging.basicConfig(
-        filename='claender.log', 
-        filemode='a', 
-        level=logging.INFO,
-        format='%(asctime)s - %(levelname)s - %(message)s'
-    )
+from logger import logger
 
 load_dotenv()
 
@@ -27,7 +20,10 @@ prompt = """
 
         - Based on query first decide which tool, you have to use
         - Perform acions based on tool description
-        - Give response with tool response 
+        
+        Response:
+            - Give response with tool output and what tool return based on that give LLM response.
+            - In response don't give day like - monday, sunday
 
         """
 
@@ -37,7 +33,7 @@ def run_agent(query: str):
 
     try:
 
-        logging.info("Run agent function called...")
+        logger.info("Run agent function called...")
 
         print(f"Run agent function called..., To run the agent\n")
 
@@ -49,10 +45,11 @@ def run_agent(query: str):
 
         print(f"Result is: {result}")
 
-        logging.info("Run agent function gave response successfully")
+        logger.info("Run agent function gave response successfully")
 
         return result
     
     except Exception as e:
         print(f"Facing error in run the agnet, Error: {str(e)}\n")
+        logger.exception("Facing error in run the agnet")
         return HTTPException(status_code=500, detail=f"Erro:{str(e)}")

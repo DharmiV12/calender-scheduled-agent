@@ -1,24 +1,29 @@
 {
     "events": [
         {
-            "title": "call with client",
-            "time": "2026-03-23T20:00",
-            "duration minutes": 60
+            "title": "client meet",
+            "time": "2026-03-25T20:00",
+            "duration_minutes": 60
         },
         {
-            "title": "Meeting with employees",
-            "time": "2026-03-25T10:00",
-            "duration minutes": 60
+            "title": "Mall visiting",
+            "time": "2026-03-30T09:00",
+            "duration_minutes": 60
         },
         {
-            "title": "go to hospital",
-            "time": "2026-03-24T20:00",
-            "duration minutes": 120
+            "title": "cloth buying",
+            "time": "2026-03-30T11:00",
+            "duration_minutes": 30
         },
         {
-            "title": "go to mall",
-            "time": "2026-03-25T10:30",
-            "duration minutes": 60
+            "title": "mall visiting",
+            "time": "2026-04-30T09:00",
+            "duration_minutes": 180
+        },
+        {
+            "title": "toys buying",
+            "time": "2026-04-30T11:00",
+            "duration_minutes": 60
         }
     ]
 }
